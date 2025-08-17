@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insights - BrandBrush</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/brandbrush-logo.svg" alt="BrandBrush" class="logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="blog.html" class="nav-link active">Insights</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Header (matching portfolio header style) -->
+    <section class="portfolio-header">
+        <div class="container">
+            <h1>Insights & Expertise</h1>
+            <p class="portfolio-subtitle">Strategic insights and industry expertise to elevate your brand</p>
+        </div>
+    </section>
+
+    <!-- Blog Filters (matching portfolio filter style) -->
+    <section class="portfolio-filters">
+        <div class="container">
+            <div class="filter-pills">
+                <button class="filter-pill active" data-filter="all">All Insights</button>
+                <button class="filter-pill" data-filter="brand-strategy">Brand Strategy</button>
+                <button class="filter-pill" data-filter="digital-marketing">Digital Marketing</button>
+                <button class="filter-pill" data-filter="creative-design">Creative Design</button>
+                <button class="filter-pill" data-filter="communications">Communications</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="portfolio-showcase">
+        <div class="container">
+            <div class="featured-article-card">
+                <div class="featured-image">
+                    <img src="https://via.placeholder.com/800x400/0D1F4B/ffffff?text=Featured+Article" alt="Featured Article" class="featured-bg">
+                    <div class="featured-overlay">
+                        <span class="featured-category">Brand Strategy</span>
+                    </div>
+                </div>
+                <div class="featured-content">
+                    <h2 class="featured-title">The Future of African Branding: Authenticity Meets Global Appeal</h2>
+                    <p class="featured-teaser">Explore how African brands are successfully balancing cultural authenticity with international market demands, creating unique positioning strategies that resonate globally while staying true to their roots.</p>
+                    <div class="featured-meta">
+                        <span class="featured-date">March 15, 2024</span>
+                        <span class="featured-read-time">5 min read</span>
+                    </div>
+                    <button class="case-study-btn">Read Full Article</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="portfolio-showcase">
+        <div class="container">
+            <div class="portfolio-grid blog-articles">
+                <!-- Article 1 -->
+                <article class="case-study-card" data-category="digital-marketing">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/A5D036/ffffff?text=Social+Media+Trends" alt="Social Media Trends" class="client-logo">
+                        <div class="card-overlay">
+                            <span class="card-category digital-marketing">Digital Marketing</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">5 Social Media Trends Shaping Ghana's Digital Landscape</h3>
+                        <p class="project-sector">March 10, 2024 • 4 min read</p>
+                        <p class="highlight-metric">Discover the emerging social media trends transforming how Ghanaian businesses connect with their audiences online.</p>
+                        <button class="case-study-btn">Read Article</button>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="case-study-card" data-category="creative-design">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/EE5D65/ffffff?text=Color+Psychology" alt="Color Psychology" class="client-logo">
+                        <div class="card-overlay">
+                            <span class="card-category creative-design">Creative Design</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Color Psychology in African Brand Design</h3>
+                        <p class="project-sector">March 8, 2024 • 6 min read</p>
+                        <p class="highlight-metric">Understanding how color choices impact brand perception and consumer behavior in the African market context.</p>
+                        <button class="case-study-btn">Read Article</button>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="case-study-card" data-category="brand-strategy">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/6BC6EB/ffffff?text=Startup+Branding" alt="Startup Branding" class="client-logo">
+                        <div class="card-overlay">
+                            <span class="card-category brand-strategy">Brand Strategy</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Building a Brand on a Startup Budget</h3>
+                        <p class="project-sector">March 5, 2024 • 5 min read</p>
+                        <p class="highlight-metric">Practical strategies for creating a strong brand identity without breaking the bank – perfect for emerging businesses.</p>
+                        <button class="case-study-btn">Read Article</button>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="case-study-card" data-category="digital-marketing">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/A5D036/ffffff?text=Local+SEO" alt="Local SEO" class="client-logo">
+                        <div class="card-overlay">
+                            <span class="card-category digital-marketing">Digital Marketing</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Local SEO for Ghanaian Businesses</h3>
+                        <p class="project-sector">March 3, 2024 • 7 min read</p>
+                        <p class="highlight-metric">Master the art of local search optimization to ensure your business appears when customers are looking for your services.</p>
+                        <button class="case-study-btn">Read Article</button>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="case-study-card" data-category="communications">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/FF8C42/ffffff?text=Crisis+Communication" alt="Crisis Communication" class="client-logo">
+                        <div class="card-overlay">
+                            <span class="card-category communications">Communications</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Crisis Communication in the Digital Age</h3>
+                        <p class="project-sector">February 28, 2024 • 6 min read</p>
+                        <p class="highlight-metric">How to protect and rebuild your brand reputation when facing public relations challenges in today's connected world.</p>
+                        <button class="case-study-btn">Read Article</button>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="case-study-card" data-category="creative-design">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/EE5D65/ffffff?text=UX+Design" alt="UX Design" class="client-logo">
+                        <div class="card-overlay">
+                            <span class="card-category creative-design">Creative Design</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">E-commerce UX Design Best Practices</h3>
+                        <p class="project-sector">February 25, 2024 • 8 min read</p>
+                        <p class="highlight-metric">Essential design principles that can significantly improve your online store's conversion rates and user experience.</p>
+                        <button class="case-study-btn">Read Article</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section (matching portfolio style) -->
+    <section class="portfolio-impact">
+        <div class="container">
+            <div class="impact-content">
+                <h2 class="impact-title">Ready to Transform Your Brand?</h2>
+                <p class="impact-subtitle">Join 500+ businesses that have elevated their brand with our strategic insights and expertise.</p>
+                <div class="impact-grid">
+                    <div class="impact-stat">
+                        <span class="stat-number" data-target="500">0</span>
+                        <span class="stat-label">Brands Transformed</span>
+                    </div>
+                    <div class="impact-stat">
+                        <span class="stat-number" data-target="95">0</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                    <div class="impact-stat">
+                        <span class="stat-number" data-target="200">0</span>
+                        <span class="stat-label">Growth Average</span>
+                    </div>
+                    <div class="impact-stat">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Industry Awards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section (matching portfolio style) -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Want strategies tailored to your brand?</h2>
+                <p>Book a free consultation today and see how we can grow your brand.</p>
+                <a href="contact.html" class="primary-button">Book Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/brandbrush-logo-white.svg" alt="BrandBrush" class="footer-logo">
+                    <p>Keeping Presence. Building Brands. Lasting Impressions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Brand Strategy</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Creative Design</a></li>
+                        <li><a href="#">Communications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Insights</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Accra, Ghana</p>
+                    <p>+233 XX XXX XXXX</p>
+                    <p>hello@brandbrush.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BrandBrush. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/blog.js"></script>
+</body>
+</html>

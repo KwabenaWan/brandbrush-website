@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - BrandBrush</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/brandbrush-logo.svg" alt="BrandBrush" class="logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="blog.html" class="nav-link">Insights</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Header -->
+    <section class="portfolio-header">
+        <div class="container">
+            <h1>Our Portfolio</h1>
+            <p class="portfolio-subtitle">Showcasing transformative brand experiences and measurable results</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <section class="portfolio-filters">
+        <div class="container">
+            <div class="filter-pills">
+                <button class="filter-pill active" data-filter="all">All Work</button>
+                <button class="filter-pill" data-filter="branding">Branding</button>
+                <button class="filter-pill" data-filter="digital">Digital Marketing</button>
+                <button class="filter-pill" data-filter="creative">Creative Design</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-showcase">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- Case Study 1 -->
+                <div class="case-study-card" data-category="branding digital">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/6BC6EB/ffffff?text=TechFlow+Logo" alt="TechFlow Solutions" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">TechFlow Solutions</h3>
+                        <p class="project-sector">Technology • Fintech</p>
+                        <p class="highlight-metric">300% increase in brand recognition</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="case-study-card" data-category="creative digital">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/A5D036/ffffff?text=AfriStyle+Logo" alt="AfriStyle Fashion" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">AfriStyle Fashion</h3>
+                        <p class="project-sector">Fashion • E-commerce</p>
+                        <p class="highlight-metric">150% ROI in 6 months</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="case-study-card" data-category="branding">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/EE5D65/ffffff?text=HealthFirst+Logo" alt="HealthFirst Clinic" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">HealthFirst Clinic</h3>
+                        <p class="project-sector">Healthcare • Medical</p>
+                        <p class="highlight-metric">50K+ new patients acquired</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 4 -->
+                <div class="case-study-card" data-category="digital">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/0D1F4B/ffffff?text=SecureBank+Logo" alt="SecureBank Ghana" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">SecureBank Ghana</h3>
+                        <p class="project-sector">Financial Services • Banking</p>
+                        <p class="highlight-metric">200% lead generation increase</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 5 -->
+                <div class="case-study-card" data-category="creative branding">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/6BC6EB/ffffff?text=Taste+of+Ghana" alt="Taste of Ghana" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Taste of Ghana</h3>
+                        <p class="project-sector">Food & Beverage • Restaurant</p>
+                        <p class="highlight-metric">5 new locations opened</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 6 -->
+                <div class="case-study-card" data-category="digital creative">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/A5D036/ffffff?text=LearnAfrica+Logo" alt="LearnAfrica Online" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">LearnAfrica Online</h3>
+                        <p class="project-sector">Education • EdTech</p>
+                        <p class="highlight-metric">10K+ active users in 3 months</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 7 -->
+                <div class="case-study-card" data-category="branding">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/EE5D65/ffffff?text=Prime+Properties" alt="Prime Properties" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Prime Properties</h3>
+                        <p class="project-sector">Real Estate • Property</p>
+                        <p class="highlight-metric">40% increase in property sales</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 8 -->
+                <div class="case-study-card" data-category="creative">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/0D1F4B/ffffff?text=Clean+Water+Initiative" alt="Clean Water Initiative" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">Clean Water Initiative</h3>
+                        <p class="project-sector">Non-Profit • Social Impact</p>
+                        <p class="highlight-metric">$500K raised for clean water</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+
+                <!-- Case Study 9 -->
+                <div class="case-study-card" data-category="digital">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/400x250/6BC6EB/ffffff?text=PayGhana+Logo" alt="PayGhana Mobile" class="client-logo">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-name">PayGhana Mobile</h3>
+                        <p class="project-sector">Fintech • Mobile App</p>
+                        <p class="highlight-metric">100K+ app downloads</p>
+                        <button class="case-study-btn">View Case Study</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 class="section-title">Our Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-stat">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">50+</h3>
+                    <p class="stat-label">Successful Projects</p>
+                </div>
+                <div class="impact-stat">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label">Client Satisfaction Rate</p>
+                </div>
+                <div class="impact-stat">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">250%</h3>
+                    <p class="stat-label">Average ROI Increase</p>
+                </div>
+                <div class="impact-stat">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">15+</h3>
+                    <p class="stat-label">Industries Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <h2>Ready to see your brand featured here?</h2>
+            <p>Let's create measurable impact together.</p>
+            <button class="cta-button">Start Your Project</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/brandbrush-logo-white.svg" alt="BrandBrush" class="footer-logo">
+                    <p>Keeping Presence. Building Brands. Lasting Impressions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Brand Strategy</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Creative Design</a></li>
+                        <li><a href="#">Communications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Insights</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Accra, Ghana</p>
+                    <p>+233 XX XXX XXXX</p>
+                    <p>hello@brandbrush.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BrandBrush. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/portfolio.js"></script>
+</body>
+</html>
